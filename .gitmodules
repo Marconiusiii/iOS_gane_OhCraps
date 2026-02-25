@@ -1,0 +1,3 @@
+[submodule "engine/ohcraps-python"]
+	path = engine/ohcraps-python
+	url = https://github.com/Marconiusiii/OhCraps
